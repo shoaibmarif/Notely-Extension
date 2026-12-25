@@ -26,57 +26,67 @@ Private rich-text notepad for Chrome: side panel notes, Markdown shortcuts, chec
 
 ## Detailed description
 
-```
-Notely is a fast, private notepad that lives right in Chrome. Take notes in the toolbar popup, keep them open in the side panel while you browse, or write in a full tab. Every note stays in sync, and everything is stored locally on your device.
+```Notely is a private notepad for Chrome. Take notes in the toolbar popup, keep them open in the side panel while you browse, or write in a full tab. It combines a rich text editor, checklists, a web clipper and version history, with no account needed. Your notes are saved on your own device.
 
-★ WRITE BEAUTIFUL NOTES
-• Rich-text editor with headings, bold, italic, underline, highlights, quotes, code blocks, links and emoji
-• Markdown shortcuts as you type: "# " for a heading, "- " for a list, "[ ] " for a checklist, "> " for a quote, ``` for code
-• To-do lists and checklists with nesting (Tab / Shift+Tab)
-• Reliable undo and redo, and clean copy-paste from any website
-• Light and dark themes, six accent colors, Sans / Serif / Mono fonts
+★ RICH TEXT NOTEPAD WITH MARKDOWN SHORTCUTS
+• Headings, bold, italic, underline, highlights, quotes, code blocks, links and emoji
+• Markdown shortcuts as you type: "# " for a heading, "- " for a list, "> " for a quote
+• To-do lists with nested checkboxes: type "[ ] " to start one
+• Undo and redo for each note, and clean pasting from other websites
+• Light and dark mode, six accent colors, and Sans, Serif or Mono fonts
 
-★ NOTES IN THE SIDE PANEL
-• Keep your notepad open next to any website while you research, shop, study or work
-• Open it instantly with Alt+Shift+O, or start a quick note with Alt+Shift+Q
+★ SIDE PANEL NOTES
+• Keep your notes next to any website while you research, study, shop or work
+• Open the side panel with Alt+Shift+O
+• Start a quick note with Alt+Shift+Q
+• Edits stay in sync between the popup, side panel and full tab
 
 ★ WEB CLIPPER
-• Right-click to save selected text, a whole page or a link to Notely
-• Press Alt+Shift+S to clip the text you selected
-• Every clip keeps its source link, so you can always find where it came from
-• Optional "Save to Notely" button that appears when you select text (off by default, can be hidden per site)
+• Right-click to save selected text, a link, or the current page's title and address
+• Press Alt+Shift+S to save the text you selected
+• Clips keep their source link, so you can find the original again
+• Optional "Save to Notely" button when you select text (off by default, and you can hide it on any site)
 
-★ ORGANIZE AND FIND ANYTHING
-• Search all your notes instantly
-• Notebooks, tags, pinning and archive
-• Command palette (Ctrl/Cmd+K) for every note and action
-• Trash with undo, so nothing is ever deleted by accident
+★ ORGANIZE AND SEARCH YOUR NOTES
+• Search all your notes in one place
+• Sort them with notebooks, tags, pins and an archive
+• Jump to any note or action with the command palette (Ctrl/Cmd+K)
+• Deleted notes go to the trash first, with undo
 
-★ VERSION HISTORY
+★ VERSION HISTORY, EXPORT AND BACKUP
 • Automatic snapshots while you write
-• Preview and restore any earlier version of a note
+• Preview and restore earlier versions of a note
+• Export notes as Markdown, HTML or plain text
+• Back up and restore your notes with a JSON file
 
-★ EXPORT AND BACKUP
-• Export notes as Markdown, HTML or plain text, or copy as Markdown
-• Full JSON backup and restore
+★ PRIVATE AND LOCAL
+• Notes are stored on your device and are never uploaded
+• No account, no servers, no analytics and no tracking
+• No ongoing access to websites unless you turn on the optional selection button
+• Works offline
 
-★ PRIVATE BY DESIGN
-• 100% local: notes are stored on your device with Chrome storage
-• No account, no sign-up, no servers, no ads, no tracking
-• No access to websites unless you turn on the optional selection button
-• Open source, so you can read every line of code
+★ GREAT FOR
+Quick notes, to-do lists, meeting notes, study notes, research, saved quotes and links, email drafts and journaling.
 
-Great for: quick notes, to-do lists, meeting notes, research, study notes, saving quotes and links, drafting emails and journaling.
+★ FREQUENTLY ASKED QUESTIONS
+Do I need an account?
+No. Install Notely and start writing.
 
-★ OPEN SOURCE
-Source code, issues and feature requests:
+Where are my notes stored?
+In Chrome's local storage on your device. They don't sync to other devices, and removing the extension deletes them, so export a backup first.
+
+Can I move my notes to another computer?
+Yes. Export a JSON backup and import it there.
+
+★ SOURCE CODE AND SUPPORT
+Read the code, report a problem or request a feature on GitHub:
 https://github.com/shoaibmarif/Notely-Extension
 
-★ SPONSORED BY TOOLENHANCER
-Notely is proudly sponsored by ToolEnhancer:
-http://toolenhancer.com/
+★ SPONSORS
+ToolEnhancer: https://toolenhancer.com/
+CalcDigit: https://calcdigit.com/
 
-Made by Shoaib Arif - https://shoaibarif.vercel.app/
+Made by Shoaib Arif: https://shoaibarif.vercel.app/
 ```
 
 > Keep it honest: the Web Store rejects listings with keyword stuffing or claims the extension doesn't deliver. Every line above describes a real feature.
@@ -105,4 +115,4 @@ The HTML sources for every image are in `src/`. Edit them and re-render if the d
 | Homepage URL | `https://github.com/shoaibmarif/Notely-Extension` |
 | Support URL | `https://github.com/shoaibmarif/Notely-Extension/issues` |
 | Privacy policy | `https://github.com/shoaibmarif/Notely-Extension/blob/master/PRIVACY.md` |
-| Sponsor | `http://toolenhancer.com/` |
+| Sponsors | `https://toolenhancer.com/`, `https://calcdigit.com/` |

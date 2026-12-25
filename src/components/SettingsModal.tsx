@@ -227,7 +227,7 @@ export function SettingsModal() {
               <div style={{ textAlign: 'center', padding: '8px 0 18px' }}>
                 <div className="brand-mark" style={{ width: 46, height: 46, margin: '0 auto 12px' }}><Palette size={22} /></div>
                 <div style={{ fontSize: 18, fontWeight: 750 }}>Notely</div>
-                <div style={{ fontSize: 12, color: 'var(--text-3)' }}>Version 1.1.0 · Advanced Notepad</div>
+                <div style={{ fontSize: 12, color: 'var(--text-3)' }}>Version 1.1.1 · Advanced Notepad</div>
               </div>
               <div className="setting-group-title">Links</div>
               <div className="about-links">
@@ -248,7 +248,7 @@ export function SettingsModal() {
               {[
                 ['New note', shortcut('N')], ['Command palette', shortcut('K')],
                 ['Open popup', 'Alt+Shift+N'], ['Save selection', 'Alt+Shift+S'],
-                ['Open side panel', 'Alt+Shift+O'], ['Quick note', 'Alt+Shift+Q'],
+                [import.meta.env.MODE === 'firefox' ? 'Open sidebar' : 'Open side panel', 'Alt+Shift+O'], ['Quick note', 'Alt+Shift+Q'],
                 ['Bold / Italic / Underline', 'Ctrl+B / I / U'], ['Undo / Redo', 'Ctrl+Z / Ctrl+Shift+Z'],
                 ['Indent list item', 'Tab / Shift+Tab'], ['Open link in editor', 'Ctrl+click'],
               ].map(([label, keys]) => (

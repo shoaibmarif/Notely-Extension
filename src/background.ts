@@ -5,6 +5,11 @@ import { DEFAULT_SETTINGS, makeNote, normalizeSettings, type Note } from './lib/
 
 const BUBBLE_SCRIPT_ID = 'notely-selection-bubble'
 const MAX_CAPTURE_CHARS = 50_000
+/** Fixed at build time, so each store's bundle only contains its own branch. */
+const IS_FIREFOX = import.meta.env.MODE === 'firefox'
+
+/** Firefox's sidebar API, missing from the Chrome typings. */
+declare const browser: { sidebarAction: { open(): Promise<void> } }
 
 function escapeHtml(str: string): string {
   return String(str || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!))
@@ -110,10 +115,11 @@ async function saveLink(url: string | undefined, title: string | undefined, isLi
 }
 
 /**
- * sidePanel.open() only works while the user gesture is still active, so it must be
+ * sidePanel.open() (sidebarAction.open() in Firefox) only works while the user gesture is still active, so it must be
  * called synchronously at the start of a command / menu handler - before any await.
  */
 function openSidePanel(tab: chrome.tabs.Tab | undefined): Promise<void> {
+  if (IS_FIREFOX) return browser.sidebarAction.open().catch(() => openFullApp())
   if (tab?.windowId !== undefined && tab.windowId !== chrome.windows.WINDOW_ID_NONE && chrome.sidePanel?.open) {
     return chrome.sidePanel.open({ windowId: tab.windowId }).catch(() => openFullApp())
   }
@@ -262,7 +268,9 @@ chrome.commands.onCommand.addListener((command, tab) => {
       const payload = await readSelection(tab)
       if (payload?.text) await saveSelection(payload.text, payload.title, payload.url)
       else if (payload) void notify(false, 'Nothing selected', 'Select some text on the page, then press the shortcut again.')
-      else void notify(false, 'Can’t read this page', 'Chrome doesn’t allow extensions to read selections on this page.')
+      else void notify(false, 'Can’t read this page', IS_FIREFOX
+        ? 'Firefox doesn’t allow extensions to read selections on this page.'
+        : 'Chrome doesn’t allow extensions to read selections on this page.')
     })()
   }
 })
