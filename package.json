@@ -37,13 +37,13 @@
     "typescript": "^5.7.2",
     "vite": "^7.1.0"
   },
-  "homepage": "https://github.com/Toolvanta/notely#readme",
+  "homepage": "https://github.com/shoaibmarif/Notely-Extension#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Toolvanta/notely.git"
+    "url": "git+https://github.com/shoaibmarif/Notely-Extension.git"
   },
   "bugs": {
-    "url": "https://github.com/Toolvanta/notely/issues"
+    "url": "https://github.com/shoaibmarif/Notely-Extension/issues"
   },
   "author": {
     "name": "Shoaib Arif",

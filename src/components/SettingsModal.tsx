@@ -3,7 +3,7 @@ import {
   AlertTriangle, Database, Download, ExternalLink, Github, Globe, Heart, Info, Keyboard, Linkedin, Moon, Palette,
   RotateCcw, Sun, Trash2, Type, Upload, X,
 } from 'lucide-react'
-import { LINKS } from '../lib/links'
+import { LINKS, SPONSORS } from '../lib/links'
 import { useApp } from '../store/AppContext'
 import { exportBackup, parseBackup, type ImportResult } from '../lib/export'
 import { ACCENTS, cn, NOTE_COLORS, shortcut } from '../lib/utils'
@@ -231,12 +231,12 @@ export function SettingsModal() {
               </div>
               <div className="setting-group-title">Links</div>
               <div className="about-links">
-                {([
-                  { href: LINKS.repo, icon: Github, label: 'Source code', sub: 'github.com/Toolvanta/notely' },
+                {[
+                  { href: LINKS.repo, icon: Github, label: 'Source code', sub: 'shoaibmarif/Notely-Extension' },
                   { href: LINKS.portfolio, icon: Globe, label: 'Portfolio', sub: 'shoaibarif.vercel.app' },
                   { href: LINKS.linkedin, icon: Linkedin, label: 'LinkedIn', sub: 'in/shoaibmarif' },
-                  { href: LINKS.sponsor, icon: Heart, label: 'Sponsor', sub: 'toolenhancer.com' },
-                ] as const).map((link) => (
+                  ...SPONSORS.map((s) => ({ href: s.url, icon: Heart, label: s.name, sub: `Sponsor · ${s.host}` })),
+                ].map((link) => (
                   <a key={link.href} className="about-link" href={link.href} target="_blank" rel="noopener noreferrer">
                     <link.icon size={16} />
                     <span><strong>{link.label}</strong><small>{link.sub}</small></span>
