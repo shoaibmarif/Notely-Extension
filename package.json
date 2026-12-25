@@ -1,17 +1,19 @@
 {
   "name": "notely-advanced-notepad",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Private rich-text notepad for Chrome: side panel notes, Markdown shortcuts, checklists, web clipper and version history. 100% local.",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "npm run icons && tsc -b && vite build",
+    "build:firefox": "npm run icons && tsc -b && vite build --mode firefox",
     "build:fast": "vite build",
     "icons": "node scripts/generate-icons.mjs",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty",
-    "package": "npm run build && node scripts/package.mjs"
+    "package": "npm run build && node scripts/package.mjs",
+    "package:firefox": "npm run build:firefox && node scripts/package.mjs firefox"
   },
   "dependencies": {
     "@tiptap/extension-highlight": "^3.35.0",

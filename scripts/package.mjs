@@ -1,5 +1,6 @@
-// Zip the production build (dist/) for upload to the Chrome Web Store.
-// Usage: npm run package   →   release/notely-<version>.zip
+// Zip a production build for upload to a store.
+// Usage: npm run package           dist/          →  release/notely-<version>.zip          (Chrome)
+//        npm run package:firefox   dist-firefox/  →  release/notely-firefox-<version>.zip  (Firefox)
 // Dependency-free: writes a standard ZIP (deflate) with Node's zlib.
 import { deflateRawSync } from 'node:zlib'
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
@@ -7,10 +8,11 @@ import { join, relative, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const dist = join(root, 'dist')
+const firefox = process.argv[2] === 'firefox'
+const dist = join(root, firefox ? 'dist-firefox' : 'dist')
 const manifest = JSON.parse(readFileSync(join(dist, 'manifest.json'), 'utf8'))
 const outDir = join(root, 'release')
-const outFile = join(outDir, `notely-${manifest.version}.zip`)
+const outFile = join(outDir, `notely-${firefox ? 'firefox-' : ''}${manifest.version}.zip`)
 
 function walk(dir) {
   return readdirSync(dir).flatMap((name) => {

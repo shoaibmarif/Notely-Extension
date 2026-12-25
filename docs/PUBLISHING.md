@@ -54,7 +54,7 @@ In the dashboard, click **New item** and upload `release/notely-<version>.zip`. 
 | **Homepage URL** | `https://github.com/shoaibmarif/Notely-Extension` |
 | **Support URL** | `https://github.com/shoaibmarif/Notely-Extension/issues` |
 
-**Description:** copy the SEO-friendly description from **[docs/store/LISTING.md](store/LISTING.md)**. It includes the GitHub repository and the ToolEnhancer sponsorship. That file also lists every graphic asset with its required size.
+**Description:** copy the SEO-friendly description from **[docs/store/LISTING.md](store/LISTING.md)**. It includes the GitHub repository and both sponsors (ToolEnhancer and CalcDigit). That file also lists every graphic asset with its required size.
 
 ### Privacy practices
 

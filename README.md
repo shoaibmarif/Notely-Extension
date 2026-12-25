@@ -138,6 +138,8 @@ npm run dev        # Vite dev server: open http://localhost:5173/options.html
 npm run typecheck  # TypeScript project check
 npm run build      # icons + typecheck + production build into dist/
 npm run package    # build, then zip dist/ into release/notely-<version>.zip
+npm run build:firefox    # Firefox build into dist-firefox/
+npm run package:firefox  # build, then zip into release/notely-firefox-<version>.zip
 ```
 
 In a normal browser tab (`npm run dev`) there is no `chrome.*` API, so storage falls back to `localStorage`. That's handy for UI work, but test capture, the side panel and permissions by loading `dist` as an unpacked extension. After changing code, run `npm run build` and press the **reload** icon on Notely's card in `chrome://extensions`.
@@ -149,6 +151,10 @@ The full step-by-step guide, including the store listing text, permission justif
 1. Bump `version` in `public/manifest.json` and `package.json`.
 2. Run `npm run package` to create `release/notely-<version>.zip`.
 3. Upload the zip in the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole), fill in the listing and privacy tabs, and submit for review.
+
+### Firefox
+
+The same code builds a Firefox 140+ add-on that uses Firefox's sidebar instead of Chrome's side panel. See **[docs/PUBLISHING-FIREFOX.md](docs/PUBLISHING-FIREFOX.md)**.
 
 ## Privacy & permissions
 
