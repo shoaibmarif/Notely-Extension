@@ -13,7 +13,7 @@ Write in the popup, the side panel or a full tab, capture anything from the web,
 ![Tiptap 3](https://img.shields.io/badge/Editor-Tiptap%203-1a1a1a)
 ![Local only](https://img.shields.io/badge/Data-100%25%20local-22c55e)
 
-[GitHub](https://github.com/Toolvanta/notely) · [Portfolio](https://shoaibarif.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shoaibmarif/) · [Sponsor](http://toolenhancer.com/)
+[GitHub](https://github.com/shoaibmarif/Notely-Extension) · [Portfolio](https://shoaibarif.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shoaibmarif/) · Sponsors: [ToolEnhancer](https://toolenhancer.com/) & [CalcDigit](https://calcdigit.com/)
 
 <img src="docs/screenshots/editor-light.png" alt="Notely editor with a note open, the rail on the left and the formatting toolbar" width="900" />
 
@@ -120,8 +120,8 @@ Browser-level shortcuts can be changed at `chrome://extensions/shortcuts`.
 Requires **Node.js 20+** and **Chrome 116+**.
 
 ```bash
-git clone https://github.com/Toolvanta/notely.git
-cd notely
+git clone https://github.com/shoaibmarif/Notely-Extension.git
+cd Notely-Extension
 npm install
 npm run build
 ```
@@ -202,7 +202,7 @@ popup.html · sidepanel.html · options.html   Entry points
 
 ## Contributing
 
-Issues and pull requests are welcome at **[github.com/Toolvanta/notely](https://github.com/Toolvanta/notely)**.
+Issues and pull requests are welcome at **[github.com/shoaibmarif/Notely-Extension](https://github.com/shoaibmarif/Notely-Extension)**.
 
 1. Fork the repo and create a branch: `git checkout -b feature/my-idea`.
 2. Run `npm run typecheck && npm run build` before opening a PR.
@@ -212,9 +212,9 @@ Issues and pull requests are welcome at **[github.com/Toolvanta/notely](https://
 
 Built by **Shoaib Arif**.
 
-- **Source code:** [github.com/Toolvanta/notely](https://github.com/Toolvanta/notely)
+- **Source code:** [github.com/shoaibmarif/Notely-Extension](https://github.com/shoaibmarif/Notely-Extension)
 - **Portfolio:** [shoaibarif.vercel.app](https://shoaibarif.vercel.app/)
 - **LinkedIn:** [in/shoaibmarif](https://www.linkedin.com/in/shoaibmarif/)
-- **Sponsor:** [toolenhancer.com](http://toolenhancer.com/)
+- **Sponsors:** [ToolEnhancer](https://toolenhancer.com/) and [CalcDigit](https://calcdigit.com/)
 
 If Notely helps you, a ⭐ on GitHub or a sponsorship keeps it going.

@@ -70,7 +70,7 @@ Great for: quick notes, to-do lists, meeting notes, research, study notes, savin
 
 ★ OPEN SOURCE
 Source code, issues and feature requests:
-https://github.com/Toolvanta/notely
+https://github.com/shoaibmarif/Notely-Extension
 
 ★ SPONSORED BY TOOLENHANCER
 Notely is proudly sponsored by ToolEnhancer:
@@ -102,7 +102,7 @@ The HTML sources for every image are in `src/`. Edit them and re-render if the d
 
 | Field | Value |
 | --- | --- |
-| Homepage URL | `https://github.com/Toolvanta/notely` |
-| Support URL | `https://github.com/Toolvanta/notely/issues` |
-| Privacy policy | `https://github.com/Toolvanta/notely/blob/master/PRIVACY.md` |
+| Homepage URL | `https://github.com/shoaibmarif/Notely-Extension` |
+| Support URL | `https://github.com/shoaibmarif/Notely-Extension/issues` |
+| Privacy policy | `https://github.com/shoaibmarif/Notely-Extension/blob/master/PRIVACY.md` |
 | Sponsor | `http://toolenhancer.com/` |

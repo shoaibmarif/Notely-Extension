@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react'
+import { Fragment, useMemo, useState } from 'react'
 import { Archive, Files, Heart, Layers, NotebookPen, Plus, RotateCcw, Search, Trash2 } from 'lucide-react'
-import { LINKS, SPONSOR_NAME } from '../lib/links'
+import { SPONSORS } from '../lib/links'
 import { useApp, type RailView } from '../store/AppContext'
 import { TabBar } from './TabBar'
 import { cn, colorHex, excerpt, formatRelative } from '../lib/utils'
@@ -62,10 +62,17 @@ export function Sidebar() {
         {rail === 'trash' && <TrashList />}
       </div>
 
-      <a className="sidebar__sponsor" href={LINKS.sponsor} target="_blank" rel="noopener noreferrer" title={`Visit ${SPONSOR_NAME}`}>
-        <Heart size={12} className="sidebar__sponsor-heart" />
-        <span>Sponsored by <strong>{SPONSOR_NAME}</strong></span>
-      </a>
+      <div className="sidebar__sponsor">
+        <span><Heart size={12} className="sidebar__sponsor-heart" /> Sponsored by</span>
+        <span>
+          {SPONSORS.map((s, i) => (
+            <Fragment key={s.url}>
+              {i > 0 && ' & '}
+              <a href={s.url} target="_blank" rel="noopener noreferrer" title={`Visit ${s.name}`}>{s.name}</a>
+            </Fragment>
+          ))}
+        </span>
+      </div>
     </aside>
   )
 }

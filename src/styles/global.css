@@ -721,13 +721,10 @@ kbd { font-family: var(--font); font-size: 10.5px; font-weight: 650; background:
 
 /* Sponsor credit pinned to the bottom of the rail */
 .sidebar__sponsor {
-  flex: 0 0 auto; display: flex; align-items: center; justify-content: center; gap: 6px;
-  margin: 0 -2px; padding: 9px 10px; border-radius: 8px; border-top: 1px solid var(--border);
-  font-size: 11px; color: var(--text-3); text-decoration: none; white-space: nowrap; overflow: hidden;
-  transition: color var(--t), background var(--t);
+  flex: 0 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 4px;
+  margin: 0 -2px; padding: 9px 4px; border-top: 1px solid var(--border);
+  font-size: 11px; color: var(--text-3); white-space: nowrap;
 }
-.sidebar__sponsor span { overflow: hidden; text-overflow: ellipsis; }
-.sidebar__sponsor strong { font-weight: 700; color: var(--text-2); }
-.sidebar__sponsor-heart { flex: 0 0 auto; color: #f43f5e; }
-.sidebar__sponsor:hover { background: var(--surface-hover); color: var(--text-2); }
-.sidebar__sponsor:hover strong { color: var(--accent); }
+.sidebar__sponsor-heart { color: #f43f5e; vertical-align: -2px; margin-right: 2px; }
+.sidebar__sponsor a { font-weight: 700; color: var(--text-2); text-decoration: none; transition: color var(--t); }
+.sidebar__sponsor a:hover { color: var(--accent); text-decoration: underline; }

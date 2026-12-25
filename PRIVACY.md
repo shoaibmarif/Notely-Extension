@@ -44,4 +44,4 @@ If this policy changes, the updated version will be published in the project rep
 
 ## Contact
 
-Questions or concerns: open an issue at <https://github.com/Toolvanta/notely/issues>.
+Questions or concerns: open an issue at <https://github.com/shoaibmarif/Notely-Extension/issues>.

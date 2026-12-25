@@ -51,8 +51,8 @@ In the dashboard, click **New item** and upload `release/notely-<version>.zip`. 
 | **Small promo tile** | `docs/store/promo-small-440x280.png` |
 | **Marquee promo tile** | `docs/store/promo-marquee-1400x560.png` |
 | **Official URL** | Your verified site, if you did step 1.5 |
-| **Homepage URL** | `https://github.com/Toolvanta/notely` |
-| **Support URL** | `https://github.com/Toolvanta/notely/issues` |
+| **Homepage URL** | `https://github.com/shoaibmarif/Notely-Extension` |
+| **Support URL** | `https://github.com/shoaibmarif/Notely-Extension/issues` |
 
 **Description:** copy the SEO-friendly description from **[docs/store/LISTING.md](store/LISTING.md)**. It includes the GitHub repository and the ToolEnhancer sponsorship. That file also lists every graphic asset with its required size.
 
@@ -90,7 +90,7 @@ Notely is a notepad: it lets users write, organize and export notes, and save te
 **Privacy policy URL**
 
 ```
-https://github.com/Toolvanta/notely/blob/master/PRIVACY.md
+https://github.com/shoaibmarif/Notely-Extension/blob/master/PRIVACY.md
 ```
 
 *(Push `PRIVACY.md` to GitHub first; this URL must be publicly reachable.)*
